@@ -2,26 +2,26 @@
 class McpCtl < Formula
   desc "One config file for all your MCP servers"
   homepage "https://github.com/erikenz/mcp-ctl"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.3.0/mcp-ctl-0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ae3dc522b12602f78443e7b3ee766aa841b59d8b306a3b1f27b30c8337b5b94f"
+      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.4.0/mcp-ctl-0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bf8ef976d37128d4f68136c9f4df8f448c8b69a784005b28751a5ae39e223f44"
     else
-      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.3.0/mcp-ctl-0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d5522a4fcf9327a0be283b76fd7531656b476fb499ed3ed9c93e6c28689d4a8f"
+      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.4.0/mcp-ctl-0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d9d927d8b36772edbca50dbe0c35573571afda3388deefae498b9cbe5a595841"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.3.0/mcp-ctl-0.3.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "d718ff6fb035e36e7ea7e4ac4228299747a9eca17a5e4ff5066095d820ab4dae"
+      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.4.0/mcp-ctl-0.4.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "9b97947e1f55ca137fbc2c7240586f661ad7dcc8dd03ae1c989db308ce902098"
     else
-      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.3.0/mcp-ctl-0.3.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "4107944ea46c0397142e6775beb759cb542b82e0f3e43bab342a6213b08f588d"
+      url "https://github.com/erikenz/mcp-ctl/releases/download/v0.4.0/mcp-ctl-0.4.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "64c423bc6a443ca2a9911a0ce3581cab847f13d164a05d03c6184b768ca02a02"
     end
   end
 
